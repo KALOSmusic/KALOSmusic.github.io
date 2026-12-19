@@ -8,7 +8,7 @@ const KALOS_ALBUMS = [
   "slug": "funny-jokes-for-bad-people",
   "url": "/works/funny-jokes-for-bad-people/",
   "albumName": "Funny Jokes For Bad People",
-  "title": "Funny Jokes For Bad People",
+  "title": "\"Funny Jokes For Bad People\"",
   "genre": "Cartoon Grindcore / Avant-Garde Metal / Sonic Collage / Grotesque Pastiche",
   "cover": "funny-jokes-cover.webp",
   "images": [
