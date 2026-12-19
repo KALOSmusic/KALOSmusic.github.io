@@ -4,6 +4,69 @@
 */
 
 const KALOS_ALBUMS = [
+{
+  "slug": "funny-jokes-for-bad-people",
+  "url": "/works/funny-jokes-for-bad-people/",
+  "albumName": "Funny Jokes For Bad People",
+  "title": "Funny Jokes For Bad People",
+  "genre": "Cartoon Grindcore / Avant-Garde Metal / Sonic Collage / Grotesque Pastiche",
+  "cover": "funny-jokes-cover.webp",
+  "images": [
+    "funny-jokes-back.webp"
+  ],
+  "youtubePlaylistId": "PLBlMDxIrP0_E",
+  "hideLyrics": true,
+  "tracks": [
+    {
+      "title": "Welcome to Our Silly World",
+      "lyrics": ""
+    },
+    {
+      "title": "Wile E. Coyote",
+      "lyrics": ""
+    },
+    {
+      "title": "Popeye",
+      "lyrics": ""
+    },
+    {
+      "title": "Dick Dastardly & Muttley",
+      "lyrics": ""
+    },
+    {
+      "title": "Woody Woodpecker",
+      "lyrics": ""
+    },
+    {
+      "title": "The Flintstones",
+      "lyrics": ""
+    },
+    {
+      "title": "Pink Panther Pt 1",
+      "lyrics": ""
+    },
+    {
+      "title": "Mickey Mouse",
+      "lyrics": ""
+    },
+    {
+      "title": "Scooby-Doo",
+      "lyrics": ""
+    },
+    {
+      "title": "Pink Panther Pt 2",
+      "lyrics": ""
+    },
+    {
+      "title": "That's All, Assholes",
+      "lyrics": ""
+    }
+  ],
+  "concept": {
+    "it": "<p><i>Funny Jokes For Bad People</i> è un mini-album sperimentale costruito sulla decostruzione e sulla reinterpretazione grottesca dell'universo musicale dei cartoni animati classici. Un cortocircuito sonoro nel quale satira, schizofrenia compositiva, brutalità e comicità grottesca convivono all'interno di un linguaggio musicale deliberatamente imprevedibile.</p><p>Il progetto mette in collisione mondi sonori apparentemente inconciliabili: frammenti melodici familiari, orchestrazioni caricaturali, voci deformate ed effetti sonori slapstick si intrecciano con grindcore, death metal old-school, hardcore, breakdown slam e musica elettronica.</p><p>Motivetti iconici, jingle, brevi sequenze melodiche e formule musicali immediatamente riconoscibili vengono deformati, trasfigurati e ricontestualizzati. Alcune delle espressioni verbali più caratteristiche dei personaggi riaffiorano sotto forma di frammenti vocali, urla, declamazioni caricaturali e interventi parodistici, diventando parte integrante della costruzione sonora piuttosto che veri e propri testi.</p><p>Il linguaggio musicale dell'animazione non rappresenta un semplice elemento nostalgico o una citazione parodistica, ma costituisce il materiale stesso della sperimentazione. Melodie, sonorità e gesti musicali vengono smembrati, alterati, ricomposti e catapultati in contesti estranei alla loro natura originaria, generando continui cortocircuiti espressivi.</p><p>La scrittura musicale esaspera alcuni dei meccanismi tipici dell'animazione classica: l'iperbole, l'imprevedibilità, la deformazione, la sincronizzazione esasperata tra gesto e suono, il repentino passaggio da una situazione all'altra. Transizioni violente, silenzi improvvisi, false partenze, accelerazioni frenetiche, cambi repentini di tempo e brusche inversioni emotive diventano elementi strutturali della composizione.</p><p>L'umorismo non è un semplice ornamento, ma un principio compositivo. La comicità nasce dal contrasto, dall'esagerazione, dalla distruzione delle aspettative e dall'accostamento di elementi musicali apparentemente incompatibili. Il confine tra il comico e l'inquietante, tra il ridicolo e il violento, viene continuamente attraversato e dissolto.</p><p>Una delle principali sfide del progetto è consistita nel tradurre un impianto compositivo così anticonvenzionale in risultati sonori concreti attraverso strumenti di generazione musicale assistita dall'intelligenza artificiale. La complessità non risiedeva soltanto nell'ideazione di accostamenti, strutture e comportamenti musicali volutamente assurdi, ma soprattutto nella difficoltà di indurre i sistemi generativi a rispettare direttive così lontane dalle loro naturali tendenze alla regolarità, alla continuità e alla coerenza stilistica.</p><p>Un articolato processo di sperimentazione, riformulazione delle direttive, generazione, selezione e post-produzione è stato necessario per governare l'imprevedibilità dello strumento senza rinunciare a quella del linguaggio musicale.</p><p>Dietro l'apparente anarchia sonora si sviluppa così una ricerca fondata sulla frammentazione, sulla discontinuità e sulla manipolazione dei linguaggi musicali. Non una semplice raccolta di parodie, ma un'esplorazione delle possibilità espressive dell'assurdo, della dissacrazione e del grottesco.</p><p>Undici episodi musicali condensati in circa quattordici minuti di caos organizzato, isteria sonora, nostalgia deformata e ferocia musicale. Un universo cartoon degenerato, nel quale la logica narrativa cede il passo a una successione di incidenti musicali, esplosioni di violenza e deliranti manifestazioni di comicità.</p><p><strong>L'obiettivo non era riprodurre i cartoni animati originali, ma sabotarne l'innocenza musicale.</strong></p><p><small>Progetto artistico indipendente, non affiliato né approvato dai titolari dei diritti sui personaggi o sulle opere citate.</small></p>",
+    "en": "<p><i>Funny Jokes For Bad People</i> is an experimental mini-album built around the deconstruction and grotesque reinterpretation of the musical universe of classic cartoons. A sonic short circuit in which satire, compositional schizophrenia, brutality and grotesque comedy coexist within a deliberately unpredictable musical language.</p><p>The project brings seemingly irreconcilable sonic worlds into collision: familiar melodic fragments, caricatural orchestrations, distorted voices and slapstick sound effects intertwine with grindcore, old-school death metal, hardcore, slam breakdowns and electronic music.</p><p>Iconic tunes, jingles, brief melodic sequences and instantly recognizable musical phrases are distorted, transfigured and recontextualized. Some of the characters' most distinctive catchphrases resurface as vocal fragments, screams, caricatured declamations and parodic interjections, becoming integral elements of the sonic construction rather than conventional lyrics.</p><p>The musical language of animation is not merely a nostalgic element or a parodic reference, but the very material of experimentation. Melodies, sounds and musical gestures are dismantled, altered, reassembled and thrust into contexts alien to their original nature, generating constant expressive short circuits.</p><p>The musical writing exaggerates some of the defining mechanisms of classic animation: hyperbole, unpredictability, distortion, exaggerated synchronization between gesture and sound, and abrupt shifts from one situation to another. Violent transitions, sudden silences, false starts, frantic accelerations, abrupt tempo changes and emotional reversals become structural elements of the composition.</p><p>Humor is not merely an embellishment, but a compositional principle. Comedy emerges from contrast, exaggeration, the destruction of expectations and the juxtaposition of seemingly incompatible musical elements. The boundaries between the comic and the unsettling, the ridiculous and the violent, are continually crossed and dissolved.</p><p>One of the project's greatest challenges was translating such an unconventional compositional framework into tangible sonic results through AI-assisted music generation. The complexity lay not only in conceiving deliberately absurd combinations, structures and musical behaviors, but above all in directing generative systems to follow instructions so far removed from their inherent tendencies toward regularity, continuity and stylistic coherence.</p><p>An extensive process of experimentation, instruction refinement, generation, selection and post-production was necessary to control the unpredictability of the tool without sacrificing the unpredictability of the musical language itself.</p><p>Beneath the apparent sonic anarchy lies an exploration of fragmentation, discontinuity and the manipulation of musical languages. Rather than a mere collection of parodies, the album investigates the expressive possibilities of absurdity, irreverence and the grotesque.</p><p>Eleven musical episodes condensed into approximately fourteen minutes of organized chaos, sonic hysteria, distorted nostalgia and musical ferocity. A degenerate cartoon universe in which narrative logic gives way to a succession of musical accidents, explosions of violence and delirious manifestations of comedy.</p><p><strong>The aim was not to recreate the original cartoons, but to sabotage their musical innocence.</strong></p><p><small>An independent artistic project. Not affiliated with or endorsed by the owners of the referenced characters or works.</small></p>"
+  }
+},
   {
     slug: "interferences",
     url: "/works/interferences/",
@@ -395,6 +458,107 @@ const KALOS_FUN = [
 ];
 
 const KALOS_SINGLES = [
+{
+  "type": "single",
+  "slug": "ars-errandi",
+  "url": "/works/singles/ars-errandi/",
+  "albumName": "Ars Errandi",
+  "title": "Ars Errandi",
+  "genre": "Instrumental / Experimental Jazz / Avant-Garde Rock / RIO",
+  "cover": "works/singles/ars-errandi.webp",
+  "youtubeVideoId": "1ZlneoUgHqg",
+  "concept": {
+    "it": "<p><i>Ars Errandi</i> — l'arte di errare.</p><p>Nel suo duplice significato, errare indica tanto lo sbagliare quanto il vagare senza una meta prestabilita. Due accezioni apparentemente distanti che, nella ricerca artistica, possono diventare complementari: l'errore come possibilità, lo smarrimento come occasione di scoperta, la deviazione come alternativa al percorso conosciuto.</p><p>La composizione esplora le possibilità espressive dell'incontro tra jazz sperimentale, rock d'avanguardia e ricerca compositiva. Suggestioni della scuola di Canterbury, del Rock in Opposition e dell'universo musicale zappiano confluiscono in un linguaggio caratterizzato da dissonanze, deviazioni melodiche, mutamenti ritmici e contrasti espressivi.</p><p>Il percorso musicale si sviluppa attraverso traiettorie mutevoli, deviazioni inattese e continui cambi di prospettiva, privilegiando la libertà espressiva rispetto alla prevedibilità strutturale e al virtuosismo fine a sé stesso.</p><p>L'errore, inteso come deviazione dalla norma, non rappresenta necessariamente un fallimento, ma può diventare il presupposto di una nuova possibilità espressiva. Analogamente, il vagare senza una destinazione prestabilita consente di esplorare territori musicali che un percorso rigidamente tracciato lascerebbe inesplorati.</p><p>Errare per esplorare.<br>Sbagliare per scoprire.<br>Smarrirsi per trovare ciò che non si stava cercando.</p><p><strong>L'imprevisto come principio compositivo.</strong></p>",
+    "en": "<p><i>Ars Errandi</i> — the art of erring, the art of wandering.</p><p>The Latin verb <i>errare</i> carries a dual meaning: to make a mistake and to wander without a predetermined destination. Two seemingly distant meanings that, within artistic exploration, can become complementary: error as possibility, disorientation as an opportunity for discovery, deviation as an alternative to the familiar path.</p><p>The composition explores the expressive possibilities arising from the encounter between experimental jazz, avant-garde rock and compositional exploration. Influences from the Canterbury scene, Rock in Opposition and Frank Zappa's musical universe converge in a language characterized by dissonance, melodic deviations, rhythmic shifts and expressive contrasts.</p><p>The musical journey unfolds through shifting trajectories, unexpected detours and constant changes of perspective, privileging expressive freedom over structural predictability and virtuosity for its own sake.</p><p>Error, understood as a departure from the norm, does not necessarily represent failure, but may become the starting point for new expressive possibilities. Likewise, wandering without a predetermined destination allows for the exploration of musical territories that a rigidly defined path would leave undiscovered.</p><p>Wandering to explore.<br>Erring to discover.<br>Getting lost to find what we were not looking for.</p><p><strong>The unexpected as a compositional principle.</strong></p>"
+  },
+  "tracks": [
+    {
+      "title": "Ars Errandi",
+      "lyrics": ""
+    }
+  ],
+  "instrumental": true
+},
+{
+  "type": "single",
+  "slug": "una-cazzo-di-vetrina",
+  "url": "/works/singles/una-cazzo-di-vetrina/",
+  "albumName": "Una Cazzo Di Vetrina",
+  "title": "Una Cazzo Di Vetrina",
+  "genre": "Groove Metal / Rap Metal / Post-Hardcore / Anarcho-Punk",
+  "cover": "works/singles/una-cazzo-di-vetrina.webp",
+  "youtubeVideoId": "nW4LCHZbf2E",
+  "concept": {
+    "it": "<p>Un brano di denuncia sociale e politica che mette in discussione la gerarchia dell'indignazione collettiva, il ruolo dell'informazione e le contraddizioni di una società nella quale la tutela della proprietà sembra assumere maggiore importanza della dignità umana.</p><p>La potenza ritmica del groove metal, l'urgenza espressiva del rap metal, l'aggressività del post-hardcore e l'attitudine dissacrante dell'anarcho-punk danno voce alla rabbia contro lo sfruttamento, la precarietà, le disuguaglianze sociali e la criminalizzazione del dissenso.</p><p>Un attacco frontale all'ipocrisia di una società capace di indignarsi per un vetro infranto e di assuefarsi alla sofferenza quotidiana delle persone.</p>",
+    "en": "<p>A song of social and political protest that challenges the hierarchy of collective outrage, the role of the media and the contradictions of a society in which the protection of property seems to take precedence over human dignity.</p><p>The rhythmic power of groove metal, the expressive urgency of rap metal, the aggression of post-hardcore and the irreverent attitude of anarcho-punk give voice to anger against exploitation, job insecurity, social inequality and the criminalization of dissent.</p><p>A frontal attack on the hypocrisy of a society capable of expressing outrage over a shattered window while growing accustomed to people's everyday suffering.</p>"
+  },
+  "tracks": [
+    {
+      "title": "Una Cazzo Di Vetrina",
+      "lyrics": "Ho sentito al telegiornale: EMERGENZA NAZIONALE!\nCosì non può andare: INDIGNAZIONE GENERALE!\nPovera vetrina, che vergogna, che rovina!\nNotizia in prima pagina domani mattina!\n\nUn vetro rotto è diventato un caso di Stato\nChi muore sul lavoro è già stato dimenticato!\nTre morti al giorno non fanno nessun rumore,\nMa UNA CAZZO DI VETRINA fa ESPLODERE IL RANCORE!\n\nTi indigni per la protesta, per il DANNO AL CAPITALE,\nInvece un uomo morto è un DANNO COLLATERALE!\nIndignàti per un vetro, non per chi non può campare\nLa colpa è solo loro che non si danno da fare!\n\nSei mesi per una visita, fai prima a schiattare\nMa se hai soldi NO PRòBLEM basta solo prenotare!\nOspedali senza medici, SCUOLE DISASTRATE\nPriorità al decoro: VETRINE TUTELATE!\n\nUNA CAZZO DI VETRINA\nUNA CAZZO DI VETRINA\n\nQuartieri abbandonati, case fredde e mura scure\nFamiglie sfrattate, niente sogni, solo paure\nRepubblica fondata sul lavoro: DICE IL COPIONE!\nMa trova un posto fisso: AUGURI, COGLIONE!\n\nTre mesi di contratto e poi sei di nuovo nella lista,\nOppure partita Iva, così vuole lo stato liberista:\nNé ferie, né malattia: la chiamano EMANCIPAZIONE!\nCambia il nome sulla carta, ma NON CAMBIA IL PADRONE!\n\nE se scendi in piazza, arriva il genio dal balcone:\nGrida \"VAI A LAVORARE!\", l'ha sentito in televisione.\nMa dove devo andare? DOVE DEVO BUSSARE?\nSe per avere un contratto DEVO PREGARE!\n\nIl salario è una condanna, ma l'affitto è una sentenza\nLa chiamate meritocrazia, ma è solo INDIFFERENZA!\nDifendi chi ti sfrutta, condanni chi protesta:\nBaci la mano che ti affama... E SPUTI SU CHI ALZA LA TESTA!\n\nUNA CAZZO DI VETRINA\nUNA CAZZO DI VETRINA\n\nGiornali e opinionisti: la solita retorica\nCondannano la pietra, assolvono la politica.\nTi insegnano a temere chi disturba la città,\nNon chi ti ruba il futuro E LO CHIAMA LIBERTÀ!\n\nLa pace è silenzio, la civiltà è OBBEDIENZA!\nChi protesta è un problema, CHI MUORE UN'EMERGENZA!\nNon piango un vetro rotto, se il mondo cade a pezzi\nMentre fanno b&b e ci strozzano coi prezzi\n\nTI INDIGNI PER UN VETRO — IO MI INDIGNO PER LA GENTE.\nDIFENDI LA VETRINA — IO DIFENDO CHI NON HA NIENTE.\nTU CONDANNI LA RABBIA — IO CONDANNO LA FAME.\nSE LA PACE È STARE ZITTI, NON CHIAMARLA COL MIO NOME.\n\nUNA CAZZO DI VETRINA\nUNA CAZZO DI VETRINA"
+    }
+  ]
+},
+{
+  "type": "single",
+  "slug": "monsters-gala-pt1",
+  "url": "/works/singles/monsters-gala-pt1/",
+  "albumName": "Monsters Gala pt.1",
+  "title": "Monsters Gala pt.1",
+  "genre": "Theatrical Rock / Avant-Jazz / Grotesque / Halloween Music",
+  "cover": "works/singles/monsters-gala-pt1.webp",
+  "youtubeVideoId": "tNEQgM4UhjI",
+  "concept": {
+    "it": "<p>Un grottesco gala di mostri si trasforma in una satira delle convenzioni sociali, dell'ipocrisia e del cinismo del mondo aziendale. Rock teatrale, sonorità avant-jazz, dissonanze e interpretazioni vocali caricaturali accompagnano una surreale cerimonia di premiazione, nella quale i mostri dell'immaginario horror finiscono per riflettere le più inquietanti caratteristiche della natura umana.</p>",
+    "en": "<p>A grotesque monster gala turns into a satire of social conventions, hypocrisy and corporate cynicism. Theatrical rock, avant-jazz sounds, dissonance and caricatured vocal performances accompany a surreal awards ceremony in which the monsters of horror fiction ultimately reflect the most disturbing aspects of human nature.</p>"
+  },
+  "tracks": [
+    {
+      "title": "Monsters Gala pt.1",
+      "lyrics": "Good evening, stakeholders, ghouls, and shareholders of the abyss!\nPlease take your assigned seats at Table Six!\nTonight, we celebrate the Q3 metrics of damnation,\nthe synergy of torture, and corporate innovation!\nLet’s give a round of applause to Count von Alucard,\nawarded Transfusionist of the Year for record-breaking yield,\ndraining the working class without ever cracking a shield!\nAnd a warm hand for the Zombie of the Month:\nhe hasn’t had a pulse since 1984, yet he still hits his desk by dawn!\n\nAnd special praise to Beelzebub, our legal consultant on site,\nwho successfully made the damned sign away their rights\nusing a font so small, not even God could see\nthe clause about eternal liability!\n\nClap, clap, for the master of the craft!\nWe’re the finest bunch of monsters left!\nWith a fake smile plastered on a rotting jaw,\nwe’re breaking every heart and bypassing the law!\nPass the canapés, carve the competition,\nit’s a very sophisticated tradition!\n\nAnd now... the moment you’ve all been dreading!\nThe award for Apex Monster of the Year,\nfor the creature whose malice outshines the chandelier!\n\nThey didn’t come here to eat the flesh of the living,\nthey came here to wait for someone else’s undoing!\nThe real horror isn't the fangs or the claws...\nit's the desperate need for human-style applause!\n\nClap, clap, for the master of the craft!\nWe’re the finest bunch of monsters left!\nWith a fake smile plastered on a rotting jaw,\nwe’re breaking every heart and bypassing the law!\n\nEat your neighbor! File your taxes!\nBurn the ego! Check the faxes!\nWe’re just like you, but without the skin—\ncongratulations, darling, everybody wins!"
+    }
+  ]
+},
+{
+  "type": "single",
+  "slug": "monsters-gala-pt2",
+  "url": "/works/singles/monsters-gala-pt2/",
+  "albumName": "Monsters Gala pt.2",
+  "title": "Monsters Gala pt.2",
+  "genre": "Theatrical Rock / Djent / Avant-Jazz / Halloween Music",
+  "cover": "works/singles/monsters-gala-pt2.webp",
+  "youtubeVideoId": "EEKjJzACXWg",
+  "concept": {
+    "it": "<p>Il secondo episodio di <i>Monsters Gala</i> esaspera la satira sociale e il grottesco teatrale del precedente capitolo, introducendo la pesantezza ritmica del djent accanto al rock teatrale e alle dissonanze avant-jazz. L'apparente eleganza della cerimonia degenera progressivamente in una delirante esplosione di narcisismo, rivalità e ipocrisia. Una caricatura musicale delle gerarchie aziendali, dell'ossessione per il successo e delle miserie umane, raccontata attraverso un immaginario horror tanto assurdo quanto familiare.</p>",
+    "en": "<p>The second episode of <i>Monsters Gala</i> intensifies the social satire and theatrical grotesquerie of the previous chapter, introducing the rhythmic heaviness of djent alongside theatrical rock and avant-jazz dissonance. The apparent elegance of the ceremony gradually degenerates into a delirious explosion of narcissism, rivalry and hypocrisy. A musical caricature of corporate hierarchies, the obsession with success and human failings, portrayed through horror imagery that is as absurd as it is familiar.</p>"
+  },
+  "tracks": [
+    {
+      "title": "Monsters Gala pt.2",
+      "lyrics": "Welcome, ladies, gents, and things without a face,\nTo the Annual Gala of the Sovereign Race!\nPlease adjust your tuxedos, wipe the slime from the floor,\nLeave your existential dread outside the banquet door.\nFirst award of the night goes to Nosferatu Pete!\nFor outstanding performance in the blood-bank receipt!\nHe downsized the clinic, he streamlined the veins,\nMaximizing the profit while minimizing the stains!\n\nAnd a round of applause for our zombie employee,\nThirty years at the desk without needing to pee!\nThat is pure dedication! That’s corporate drive!\nWho needs a pulse to keep the business alive?\n\nNow, the Demon of the Year, oh he made us so proud,\nLet’s hear it for Azazel, stand up in the crowd!\nHe secured forty souls with a signed GDPR,\nInformed consent is our guiding star!\nNo torture, no pitchforks, just legal deceit,\nThe modern damnation is a spreadsheet complete!\nThey look just like us under the candlelight,\nA room full of monsters, polite and uptight.\n\nClink the glasses! Pass the meat!\nWe are the elite of the corporate street!\nPat on the back, a knife in the spine,\nEverything’s grand, everything’s fine!\nWe are the mirror without the perfume,\nThe human condition in a banquet room!\n\n\"And now... The Monster of the Year Award goes to... A minor ghoul? From marketing?\"\n\nHell breaks loose! The vampire is screaming: \"He’s doing it wrong!\"\nThe witch calls the demon a pathetic sycophant!\n\"My venom is purer! My pedigree older!\"\n\"Your resume’s fake and your coffee is colder!\"\nNarcissistic collision! A tantrum of pride!\nThe masks are now melting, there’s nowhere to hide!\n\nLook at them tearing the suits from the bone,\nFighting for titles they don't even own.\nNo ghosts in the closet, no monsters in bed,\nJust middle management eating their dead.\n\nBon appétit."
+    }
+  ]
+},
+{
+  "type": "single",
+  "slug": "ghouls-of-the-club",
+  "url": "/works/singles/ghouls-of-the-club/",
+  "albumName": "Ghouls Of The Club",
+  "title": "Ghouls Of The Club",
+  "genre": "No Wave / Disco Punk / Halloween Music",
+  "cover": "works/singles/ghouls-of-the-club.webp",
+  "youtubeVideoId": "MmK7OlX0FSg",
+  "concept": {
+    "it": "<p>L'energia e l'irriverenza della disco punk incontrano la ricerca stilistica, le dissonanze e l'anticonvenzionalità della no wave in un brano a tema Halloween. Un esperimento che dimostra come la complessità musicale e la sperimentazione sonora possano convivere con il divertimento e la fisicità della musica da ballo, senza rinunciare alla propria identità artistica.</p>",
+    "en": "<p>The energy and irreverence of disco punk meet the stylistic experimentation, dissonance and unconventional approach of no wave in a Halloween-themed track. An experiment demonstrating how musical complexity and sonic exploration can coexist with the fun and physicality of dance music without sacrificing artistic identity.</p>"
+  },
+  "tracks": [
+    {
+      "title": "Ghouls Of The Club",
+      "lyrics": "Put on your mask! Put on your best skin!\nThe floor is shaking, let the nightmare begin!\nForget the graveyard, forget the old sheet,\nThe real mutations are out on the street!\nLook at them dancing, sweating out lead,\nMoving their bodies like they’re already dead!\nYou want a fright? You want a real shock?\nJust watch the ticking of the late-night clock!\n\nThe punch is bitter, the neon is bright,\nWe’re selling panic at the disco tonight!\nNo plastic pumpkins, no childish game,\nJust raw neurosis with a brand new name!\nContort your spine! Twist it till it breaks!\nLet’s see how many bad decisions it takes!\n\nDance! Dance! Till the flesh gives way!\nWe are the ghouls that the club cannot slay!\nSpin the record, spit out the tooth,\nHalloween horror is the ultimate truth!\nShake it! Break it! Burn it down to the floor!\nGive me some horror, then give me some more!\n\nStep right. Step left.\nCheck your pulse. Nothing left.\nAre you scared of the dark?\nOr are you scared of the light?\nGet down! Get down! Contort yourself!\n\nDance! Dance! Till the flesh gives way!\nWe are the ghouls that the club cannot slay!\nSpin the record, spit out the tooth,\nHalloween horror is the ultimate truth!\nShake it! Break it! Burn it down to the floor!\nGive me some horror, then give me some more!\n\nGimme more! Gimme more!\nContort!\nContort!"
+    }
+  ]
+},
   {
     type: "single",
     slug: "sugar-static",

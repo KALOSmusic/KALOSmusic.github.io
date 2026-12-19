@@ -111,9 +111,9 @@ function renderWorks() {
                       </button>
                       <span class="track-index">${String(tIndex + 1).padStart(2, "0")}</span>
                       <span class="track-title">${track.title}</span>
-                      ${work.instrumental ? "" : `<button class="track-lyrics-toggle" type="button" data-lyrics-toggle>Lyrics</button>`}
+                      ${(work.instrumental || work.hideLyrics) ? "" : `<button class="track-lyrics-toggle" type="button" data-lyrics-toggle>Lyrics</button>`}
                     </div>
-                    ${work.instrumental ? "" : `
+                    ${(work.instrumental || work.hideLyrics) ? "" : `
                     <div class="track-lyrics" data-track-lyrics hidden>
                       ${track.lyrics
                         ? `<div class="lyric-text">${escapeHtml(track.lyrics).replace(/\n/g, "<br>")}</div>`
@@ -540,7 +540,7 @@ function injectStructuredData() {
       "url": `https://kalosmusic.github.io${info.album}`,
       ...(work.youtubeVideoId ? { "sameAs": `https://www.youtube.com/watch?v=${work.youtubeVideoId}` } : work.youtubePlaylistId ? { "sameAs": `https://www.youtube.com/playlist?list=${work.youtubePlaylistId}` } : {}),
       "publisher": { "@type": "Organization", "name": "KALOS", "url": "https://kalosmusic.github.io/" },
-      ...(work.type === "single" ? { "lyrics": { "@type": "CreativeWork", "text": work.tracks[0].lyrics } } :
+      ...(work.type === "single" ? (work.instrumental || work.hideLyrics ? {} : { "lyrics": { "@type": "CreativeWork", "text": work.tracks[0].lyrics } }) :
       { "track": work.tracks.map((track, i) => ({ "@type": "MusicRecording", "name": track.title, "position": i + 1 })) })
     };
   } else if (artistProfileWork) {

@@ -18,7 +18,7 @@ Il sito è pubblicato su GitHub Pages all'indirizzo `https://kalosmusic.github.i
 
 ### File `index.html` delle singole pagine
 
-I 16 `index.html` dell'applicazione sono **punti di ingresso leggeri**, non copie del sito. Contengono soltanto:
+I 22 `index.html` dell'applicazione sono **punti di ingresso leggeri**, non copie del sito. Contengono soltanto:
 
 - metadati specifici della pagina (titolo, descrizione, canonical e anteprime social/SEO);
 - un contenitore `#kalos-app`;
@@ -65,6 +65,8 @@ Aggiungere l'oggetto in `KALOS_FUN`, usando `category: "fun"`, uno `slug` unico,
 ### Singoli
 
 Aggiungere l'oggetto in `KALOS_SINGLES`, con `type: "single"`, uno `slug` unico, `url`, `albumName`, `title`, `genre`, `concept`, `tracks` e `youtubeVideoId`. Per i singoli con copertina, usare un percorso pubblico valido. Creare il relativo piccolo entrypoint.
+
+Per omettere i testi senza classificare un lavoro come strumentale, usare `hideLyrics: true`.
 
 ### Campi di instradamento e artista
 
